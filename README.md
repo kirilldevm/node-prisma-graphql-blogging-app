@@ -33,7 +33,7 @@ This is an old GraphQL blogging application built with Prisma 1 (now deprecated)
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/kirilldevm/node-prisma-graphql-blogging-app
    cd graphql-prisma
    ```
 
